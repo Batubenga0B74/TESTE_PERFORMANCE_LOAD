@@ -1,0 +1,12 @@
+{
+  "name": "serverest_load",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "k6 run --out influxdb=http://localhost:8086/k6 index.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

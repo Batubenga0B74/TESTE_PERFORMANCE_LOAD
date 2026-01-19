@@ -1,0 +1,14 @@
+version: "3.8"
+
+services:
+  serverest:
+    image: paulogoncalvesbh/serverest:latest
+    ports:
+      -  "3002:3000" 
+    networks:
+      - perf-net
+    restart: unless-stopped
+
+networks:
+  perf-net:
+    external: true
