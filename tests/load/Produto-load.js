@@ -13,8 +13,6 @@ export const options = {
 }
 const base_URL = "http://localhost:3002";
 
-
-
 // FAZ O LIGIN UMA VEZ E PEGAMOS O TOKEN PARA CRIAR PRODUTO
 export function setup() {
 
@@ -55,7 +53,7 @@ export default function (data) {
     // `${__VU}` é o número do Virtual User (usuário virtual) que está executando o teste agora
     // `${__ITER}` é o número da iteração que esse Virtual User está executando atualmente
     // Isso garante que cada produto tenha um nome único, por exemplo: Produto-k6-5-3
-    nome: `pão-${__VU}-${__ITER}`,
+    nome: `Batubenga-${__VU}-${__ITER}`,
     preco: 470,
     descricao: "comida",
     quantidade: 10,
